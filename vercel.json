@@ -393,6 +393,10 @@
     {
       "source": "/does-pizza-hut-have-a-buffet",
       "destination": "/does-pizza-hut-have-a-buffet.html"
+    },
+    {
+      "source": "/georgia-buffet",
+      "destination": "/georgia-buffet.html"
     }
   ]
 }
