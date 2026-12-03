@@ -191,6 +191,17 @@
       "permanent": true
     },
     {
+      "source": "/alabama-buffet.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "pizza-hut-lunch-buffet.vercel.app"
+        }
+      ],
+      "destination": "https://www.pizzahutmenu.online/alabama-buffet",
+      "permanent": true
+    },
+    {
       "source": "/buffet-menu.html",
       "destination": "https://www.pizzahutmenu.online/buffet-menu",
       "permanent": true
@@ -273,6 +284,11 @@
     {
       "source": "/does-pizza-hut-have-a-buffet.html",
       "destination": "https://www.pizzahutmenu.online/does-pizza-hut-have-a-buffet",
+      "permanent": true
+    },
+    {
+      "source": "/alabama-buffet.html",
+      "destination": "https://www.pizzahutmenu.online/alabama-buffet",
       "permanent": true
     },
     {
@@ -397,6 +413,10 @@
     {
       "source": "/georgia-buffet",
       "destination": "/georgia-buffet.html"
+    },
+    {
+      "source": "/alabama-buffet",
+      "destination": "/alabama-buffet.html"
     }
   ]
 }
