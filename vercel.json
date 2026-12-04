@@ -292,6 +292,11 @@
       "permanent": true
     },
     {
+      "source": "/georgia-buffet.html",
+      "destination": "https://www.pizzahutmenu.online/georgia-buffet",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "has": [
         {
