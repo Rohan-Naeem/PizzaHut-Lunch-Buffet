@@ -202,6 +202,17 @@
       "permanent": true
     },
     {
+      "source": "/florida-buffet.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "pizza-hut-lunch-buffet.vercel.app"
+        }
+      ],
+      "destination": "https://www.pizzahutmenu.online/florida-buffet",
+      "permanent": true
+    },
+    {
       "source": "/buffet-menu.html",
       "destination": "https://www.pizzahutmenu.online/buffet-menu",
       "permanent": true
@@ -294,6 +305,11 @@
     {
       "source": "/georgia-buffet.html",
       "destination": "https://www.pizzahutmenu.online/georgia-buffet",
+      "permanent": true
+    },
+    {
+      "source": "/florida-buffet.html",
+      "destination": "https://www.pizzahutmenu.online/florida-buffet",
       "permanent": true
     },
     {
@@ -422,6 +438,10 @@
     {
       "source": "/alabama-buffet",
       "destination": "/alabama-buffet.html"
+    },
+    {
+      "source": "/florida-buffet",
+      "destination": "/florida-buffet.html"
     }
   ]
 }
