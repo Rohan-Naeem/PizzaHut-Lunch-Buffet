@@ -224,6 +224,17 @@
       "permanent": true
     },
     {
+      "source": "/meat-lovers-pizza.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "pizza-hut-lunch-buffet.vercel.app"
+        }
+      ],
+      "destination": "https://www.pizzahutmenu.online/meat-lovers-pizza",
+      "permanent": true
+    },
+    {
       "source": "/buffet-menu.html",
       "destination": "https://www.pizzahutmenu.online/buffet-menu",
       "permanent": true
@@ -326,6 +337,11 @@
     {
       "source": "/texas-buffet.html",
       "destination": "https://www.pizzahutmenu.online/texas-buffet",
+      "permanent": true
+    },
+    {
+      "source": "/meat-lovers-pizza.html",
+      "destination": "https://www.pizzahutmenu.online/meat-lovers-pizza",
       "permanent": true
     },
     {
@@ -462,6 +478,10 @@
     {
       "source": "/texas-buffet",
       "destination": "/texas-buffet.html"
+    },
+    {
+      "source": "/meat-lovers-pizza",
+      "destination": "/meat-lovers-pizza.html"
     }
   ]
 }
