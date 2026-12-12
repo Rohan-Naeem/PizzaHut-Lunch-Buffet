@@ -235,6 +235,17 @@
       "permanent": true
     },
     {
+      "source": "/hut-deals.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "pizza-hut-lunch-buffet.vercel.app"
+        }
+      ],
+      "destination": "https://www.pizzahutmenu.online/hut-deals",
+      "permanent": true
+    },
+    {
       "source": "/buffet-menu.html",
       "destination": "https://www.pizzahutmenu.online/buffet-menu",
       "permanent": true
@@ -342,6 +353,11 @@
     {
       "source": "/meat-lovers-pizza.html",
       "destination": "https://www.pizzahutmenu.online/meat-lovers-pizza",
+      "permanent": true
+    },
+    {
+      "source": "/hut-deals.html",
+      "destination": "https://www.pizzahutmenu.online/hut-deals",
       "permanent": true
     },
     {
@@ -482,6 +498,10 @@
     {
       "source": "/meat-lovers-pizza",
       "destination": "/meat-lovers-pizza.html"
+    },
+    {
+      "source": "/hut-deals",
+      "destination": "/hut-deals.html"
     }
   ]
 }
